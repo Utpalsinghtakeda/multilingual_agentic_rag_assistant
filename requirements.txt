@@ -1,0 +1,28 @@
+# Core UI
+streamlit>=1.38.0
+
+# PDF ingestion - PyMuPDF has better text extraction
+pymupdf>=1.23.0
+
+# Fallback PDF library
+pypdf>=4.0.0
+
+# OCR support for scanned PDFs (optional - requires Tesseract system binary)
+pdf2image>=1.17.0
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# Language detection
+langdetect>=1.0.9
+
+# Orchestration
+langgraph>=0.2.0
+langgraph-checkpoint-sqlite>=1.0.0
+
+# Databricks + OpenAI-compatible client for Model Serving
+# Databricks docs recommend the OpenAI wrapper via this extra.
+# Supports multimodal/vision models for image analysis
+databricks-sdk[openai]>=0.35.0
+
+# Utilities
+numpy>=1.26.0
